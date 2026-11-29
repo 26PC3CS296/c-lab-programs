@@ -1,0 +1,13 @@
+#include<stdio.h>
+int main()
+{
+    int add,sub,mul,div,mod,a,b;
+    printf("enter a and b values:");
+    scanf("%d%d",&a,&b);
+    add=a+b;
+    sub=a-b;
+    mul=a*b;
+    div=a/b;
+    mod=a%b;
+    printf("add value is:%d\nsub value is :%d\nmul value is:%d\ndiv value is:%d\nmod value is:%d",add,sub,mul,div,mod);
+}
