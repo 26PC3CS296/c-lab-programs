@@ -1,0 +1,11 @@
+#include <stdio.h>
+int main ()
+{
+printf("NAME: Sushma\n");
+printf ("ROLL No: 32");
+printf ("\nBRANCH: CSE");
+printf ("\nSECTION: E");
+printf ("\nYEAR: 1st");
+printf("\nCOLLEGE: PRAGATI UNIVERSITY");
+}
+
