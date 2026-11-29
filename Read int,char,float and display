@@ -1,0 +1,10 @@
+#include<stdio.h>
+int main()
+{
+    int x;
+    char a;
+    float b;
+    printf("enter x,a and b values:");
+    scanf("%d\n%c\n%f",&x,&a,&b);
+    printf("x val is:%d\na val is:%c\nb val is:%f",x,a,b);
+}
