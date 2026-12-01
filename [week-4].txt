@@ -1,0 +1,169 @@
+[week-4]
+1.To implement all arithmetic operations using switch case
+#include <stdio.h>
+
+int main()
+{
+    int a, b, choice;
+
+    printf("Enter a and b: ");
+    scanf("%d %d", &a, &b);
+
+    printf("1.Add  2.Sub  3.Mul  4.Div  5.Mod\n");
+    printf("Enter choice: ");
+    scanf("%d", &choice);
+
+    switch(choice)
+    {
+        case 1: printf("Add = %d", a+b);
+                break;
+        case 2: printf("Sub = %d", a-b);
+                break;
+        case 3: printf("Mul = %d", a*b);
+                break;
+        case 4: printf("Div = %d", a/b);
+                break;
+        case 5: printf("Mod = %d", a%b);
+                break;
+        default: printf("Invalid choice");
+    }
+
+    return 0;
+}
+
+
+2.To calculate the total amount for electricity bill
+#include <stdio.h>
+
+int main()
+{
+    int units;
+    float amount;
+
+    printf("Enter number of units: ");
+    scanf("%d", &units);
+
+    if (units >= 0 && units <= 30)
+        amount = units * 1.90;
+    else if (units <= 75)
+        amount = units * 3.00;
+    else if (units <= 125)
+        amount = units * 4.50;
+    else if (units <= 225)
+        amount = units * 6.00;
+    else if (units <= 400)
+        amount = units * 8.75;
+    else if (units > 400)
+        amount = units * 9.75;
+    else
+        amount = 0;
+
+    printf("Electricity bill amount is: %.2f", amount);
+
+    return 0;
+}
+
+
+3.To calculate whether the given input number is 0,+ve,-ve and even or odd
+#include <stdio.h>
+
+int main()
+{
+    int number;
+
+    printf("Enter any number: ");
+    scanf("%d", &number);
+
+    if (number == 0)
+        printf("Number is zero");
+    else if (number < 0 && number % 2 != 0)
+        printf("Number is negative and odd");
+    else if (number < 0 && number % 2 == 0)
+        printf("Number is negative and even");
+    else if (number > 0 && number % 2 != 0)
+        printf("Number is positive and odd");
+    else
+        printf("Number is positive and even");
+
+    return 0;
+}
+
+
+4.To calculate factors of a given number and also calculate factors count
+#include <stdio.h>
+
+int main()
+{
+    int n, i, count = 0;
+
+    printf("Enter n value: ");
+    scanf("%d", &n);
+
+    for (i = 1; i <= n; i++)
+    {
+        if (n % i == 0)
+        {
+            printf("%d is a factor of %d\n", i, n);
+            count++;
+        }
+    }
+
+    if (count == 2)
+        printf("%d is a prime number", n);
+    else
+        printf("%d is not a prime number", n);
+
+    printf("\nNumber of factors is: %d", count);
+
+    return 0;
+}
+
+
+5.To display 1 to n numbers using for loop ,while loop by using switch case 
+#include <stdio.h>
+
+int main()
+{
+    int i, n, choice;
+
+    printf("Enter n value: ");
+    scanf("%d", &n);
+
+    printf("1. For loop\n");
+    printf("2. While loop\n");
+    printf("3. Do-while loop\n");
+    printf("Enter your choice: ");
+    scanf("%d", &choice);
+
+    switch (choice)
+    {
+        case 1:
+            for (i = 1; i <= n; i++)
+                printf("%d ", i);
+            break;
+
+        case 2:
+            i = 1;
+            while (i <= n)
+            {
+                printf("%d ", i);
+                i++;
+            }
+            break;
+
+        case 3:
+            i = 1;
+            do
+            {
+                printf("%d ", i);
+                i++;
+            } while (i <= n);
+            break;
+
+        default:
+            printf("Invalid choice");
+    }
+
+    return 0;
+}
+
