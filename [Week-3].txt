@@ -1,0 +1,73 @@
+[Week-3]
+1.To extract last digit,last 2 digits and last three digits from 5 digit numbers
+#include <stdio.h>
+
+int main()
+{
+    int number;
+
+    printf("Enter five digit number: ");
+    scanf("%d", &number);
+
+    printf("Last digit = %d\n", number % 10);
+    printf("Last two digits = %d\n", number % 100);
+    printf("Last three digits = %d\n", number % 1000);
+
+    return 0;
+}
+2.to convert upper case alphabet char into lower case
+#include <stdio.h>
+
+int main()
+{
+    char ch;
+
+    printf("Enter uppercase character: ");
+    scanf("%c", &ch);
+
+    printf("Lowercase = %c\n", ch + 32);
+
+    return 0;
+}
+3.to calculate simple interest 
+#include <stdio.h>
+
+int main()
+{
+    int p, t, r;
+    float si;
+
+    printf("Enter p, t and r: ");
+    scanf("%d %d %d", &p, &t, &r);
+
+    si = (p * t * r) / 100.0;
+
+    printf("Simple interest = %f\n", si);
+
+    return 0;
+}
+4.to identify biggest number among 2 numbers using conditional operator 
+#include <stdio.h>
+
+int main()
+{
+    int a, b;
+
+    printf("Enter a and b: ");
+    scanf("%d %d", &a, &b);
+
+    a > b ? printf("a is big") : printf("b is big");
+
+    return 0;
+}
+5.to demonstrate increment and decrement
+#include <stdio.h>
+
+int main()
+{
+    int i = 10;
+
+    printf("%d", i++ + ++i - --i + i--);
+
+    return 0;
+}
