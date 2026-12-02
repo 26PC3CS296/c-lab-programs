@@ -1,0 +1,50 @@
+12.01 22:03
+[week-7]
+1.To read two dimensional array elements and display them
+#include <stdio.h>
+int main()
+{
+    int a[10][10], row, col, i, j;
+    printf("Enter number of rows and columns: ");
+    scanf("%d %d", &row, &col);
+    printf("Enter array elements:\n");
+    for (i = 0; i < row; i++)
+    {
+        for (j = 0; j < col; j++)
+        {
+            printf("Enter a[%d][%d] element: ", i, j);
+            scanf("%d", &a[i][j]);
+        }
+    }
+    printf("Array elements are:\n");
+    for (i = 0; i < row; i++)
+    {
+        for (j = 0; j < col; j++)
+        {
+            printf("%d\t", a[i][j]);
+        }
+        printf("\n");
+    }
+    return 0;
+}
+2.To implement all string handling functions 
+#include <stdio.h>
+#include <string.h>
+int main()
+{
+    char str1[100], str2[100];
+    printf("Enter first string: ");
+    fgets(str1, sizeof(str1), stdin);
+    str1[strcspn(str1, "\n")] = '\0';
+    printf("Length of string is: %lu\n", strlen(str1));
+    printf("Enter second string: ");
+    fgets(str2, sizeof(str2), stdin);
+    str2[strcspn(str2, "\n")] = '\0';
+    strcat(str1, str2);
+    printf("After concatenation: %s\n", str1);
+    strcpy(str1, str2);
+    printf("After copying: %s\n", str1);
+    printf("String comparison: %d\n", strcmp(str1, str2));
+    return 0;
+}
+
